@@ -1,0 +1,6 @@
+{
+  "name": "Metro Rush Adventure",
+  "description": "A vibrant 3D endless runner set across a sunlit city railway. Dodge moving trains, leap station barriers, slide under overhead signals, collect coins, and unleash power-ups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
